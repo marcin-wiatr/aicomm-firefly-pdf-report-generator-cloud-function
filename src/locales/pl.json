@@ -1,0 +1,89 @@
+{
+  "_comment": "Modified: 2025-11-14 12:30:00 - Added addressLabel translation key for system address display in table",
+  "cover": {
+    "defaultTitle": "RAPORT PRZEGLĄDU SYSTEMU FIREFLY",
+    "title": {
+      "service": "RAPORT PRZEGLĄDU SYSTEMU FIREFLY",
+      "acceptance": "RAPORT ODBIORU SYSTEMU FIREFLY",
+      "repair": "RAPORT NAPRAWY SYSTEMU FIREFLY",
+      "warranty": "RAPORT Z NAPRAWY GWARANCYJNEJ SYSTEMU FIREFLY"
+    },
+    "clientName": "Nazwa klienta: ",
+    "reportNumber": "Numer raportu: ",
+    "workDate": "Data przeprowadzenia prac: ",
+    "clientAddress": "Adres klienta: ",
+    "contactPerson": "Osoba kontaktowa: ",
+    "contactEmail": "E-mail kontaktowy: "
+  },
+  "procedures": {
+    "title": "OPIS ZAKRES I PRAC",
+    "section": "Sekcja",
+    "specification": "Specyfikacja i zakres prac"
+  },
+  "systems": {
+    "title": "SPECYFIKACJA WYKONANYCH PRAC",
+    "workDescription": "Prace zostały przeprowadzone w dniu {date} przez certyfikowanego inżyniera serwisu Firefly: {name}.",
+    "systemNumber": "System {name} nr: {number}",
+    "photoLabel": "Fotografia nr: {number}",
+    "addressLabel": "Adres systemu:",
+    "reportDate": "Data sporządzenia protokołu z przeglądu systemu Firefly: {date}.",
+    "contact": "Kontakt do działu serwisu Firefly Poland:",
+    "contactMobile": "Mobile PL: +48 660 626 222",
+    "contactEmail": "E-mail: Service.Poland@firefly.se",
+    "contactCompany": "Firefly Polska",
+    "contactAddress": "ul. Solskiego 12",
+    "contactCity": "52-416 Wrocław",
+    "contactWeb": "web: ",
+    "tableHeaders": {
+      "component": "Podzespół systemu",
+      "score": "Ocena",
+      "nextReview": "Komentarz"
+    },
+    "nextReviewDate": "Data następnego przeglądu: {date}",
+    "lastReviewDate": "Data ostatniego przeglądu: {date}",
+    "reportEmailLabel": "E-mail raportu:",
+    "contactPersonLabel": "Osoba kontaktowa:",
+    "acceptance": {
+      "conditional": "Warunkowo dopuszczam system do użytkowania.",
+      "rejected": "Nie dopuszczam systemu do użytkowania.",
+      "accepted": "Dopuszczam system do użytkowania.",
+      "unknown": "Stan systemu nieznany."
+    }
+  },
+  "legend": {
+    "green": "System zatwierdzony.",
+    "yellow": "Błędy w systemie lub funkcjonalności. Konieczne zmiany zgodnie z dokumentacja Firefly.",
+    "red": "System niesprawny. Konieczne natychmiastowe działania naprawcze.",
+    "blue": "Konieczna ponowna wizyta serwisanta Firefly."
+  },
+  "signatures": {
+    "serviceEngineer": "inżynier serwisu"
+  },
+  "defaultProcedures": {
+    "centralSystem": {
+      "name": "Układ central",
+      "description": "1. Sprawdzenie wejść, wyjść, połączeń elektrycznych, baterii i napięć wewnętrznych. \n2. Sprawdzenie konfiguracji i oprogramowania.\n3. Testowanie funkcjonalności.\n4. Sprawdzenie zatrzymania procesu produkcyjnego."
+    },
+    "pumpSystem": {
+      "name": "Układ pompowy",
+      "description": "1. Sprawdzenie wycieków.\n2. Sprawdzenie prawidłowości pracy manometrów.\n3. Sprawdzenie działania przycisku bezpieczeństwa.\n4. Sprawdzenie pracy pompy poprzez jej uruchomienie.\n5. Sprawdzenie przesyłania sygnałów alarmowych do centrali.\n6. Sprawdzenie uziemienia pompy i zabezpieczeń.\n7. Sprawdzenie parametrów i funkjonalności zbiornika ciśnieniowego.\n8. Sprawdzenie funkcjonalności i alarmów zbiornika buforowego.\n9. Kontrola/test zaworu bezpieczeństwa."
+    },
+    "detectionZones": {
+      "name": "Strefy detekcji",
+      "description": "1. Kontrola funkcji detekcji oraz czułości detektorów poprzez wywołanie detekcji.\n2. Kontrola temperatur i wskazań wilgotności detektorów.\n3. Oczyszczenie szkieł detektorów.\n4. Sprawdzenie stanu szkieł i pierścieni mocujących detektorów.\n5.Sprawdzenie zużycia przesłon detektorów.\n6.Sprawdzenie układów chłodzenia i przedmuchu detektorów."
+    },
+    "extinguishingZones": {
+      "name": "Strefy gaszenia",
+      "description": "1. Sprawdzenie funkcjonalności stref gaszenia poprzez aktywację gaszenia.\n2. Sprawdzenie i oczyszczenie filtrów wody.\n3. Sprawdzenie funkcjonalności i aktywacja zasuwy izolującej.\n4. Test połączenia elektrycznego aktywatora butli CO2.\n5. Sprawdzenie parametrów butli CO2 i ich kalibracja.\n6. Sprawdzenie drożności węży elastycznych oraz zaworu kierunkowego."
+    },
+    "heatingSystem": {
+      "name": "Układ grzania",
+      "description": "1. Sprawdzenie błędów.\n2. Sprawdzenie nastaw i funkcjonalności termostatów.\n3. Sprawdzenie przesyłania sygnałów alarmowych do centrali.\n4. Sprawdzenie uziemienia i zabezpieczeń.\n5. Sprawdzenie funkcjonalności przewodów grzejnych.\n6. Pomiar rezystancji i prądu przewodów grzejnych.\n7. Wzrokowe sprawdzenie stanu izolacji termicznej i jej ubytków."
+    },
+    "processStop": {
+      "name": "Zatrzymanie procesu, błąd techniczny",
+      "description": "1. Aktywacja przekaźnika zatrzymania procesu. \n2. Aktywacja przekaźnika błędu technicznego."
+    }
+  }
+}
+

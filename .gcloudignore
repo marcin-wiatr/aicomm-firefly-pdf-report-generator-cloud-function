@@ -1,0 +1,18 @@
+# This file specifies files that are *not* uploaded to Google Cloud
+# using gcloud. It follows the same syntax as .gitignore
+
+.gcloudignore
+.git
+.gitignore
+.github
+.cursor
+*.md
+.env
+.env.local
+*.log
+node_modules
+output
+.local-test
+.DS_Store
+service-account-key.json
+

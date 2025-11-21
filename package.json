@@ -1,0 +1,33 @@
+{
+  "name": "aicomm-firefly-pdf-report-generator-cloud-function",
+  "version": "1.0.0",
+  "description": "Cloud Function to generate PDFs from Firestore ordersPdfData documents",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "firebase emulators:start --only functions",
+    "deploy": "firebase deploy --only functions",
+    "test": "node index.js"
+  },
+  "keywords": [
+    "pdf",
+    "firestore",
+    "firebase",
+    "cloud-function"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "firebase-admin": "^11.11.0",
+    "firebase-functions": "^5.0.0",
+    "pdfkit": "^0.14.0",
+    "@google-cloud/storage": "^7.0.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "sharp": "^0.33.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+

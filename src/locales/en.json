@@ -1,0 +1,90 @@
+
+{
+  "_comment": "Modified: 2025-11-14 12:30:00 - Added addressLabel translation key for system address display in table",
+  "cover": {
+    "defaultTitle": "FIREFLY SYSTEM REVIEW REPORT",
+    "title": {
+      "service": "FIREFLY SYSTEM REVIEW REPORT",
+      "acceptance": "FIREFLY SYSTEM ACCEPTANCE REPORT",
+      "repair": "FIREFLY SYSTEM REPAIR REPORT",
+      "warranty": "FIREFLY SYSTEM WARRANTY REPAIR REPORT"
+    },
+    "clientName": "Client name: ",
+    "reportNumber": "Report number: ",
+    "workDate": "Date of work performed: ",
+    "clientAddress": "Client address: ",
+    "contactPerson": "Contact person: ",
+    "contactEmail": "Contact email: "
+  },
+  "procedures": {
+    "title": "DESCRIPTION AND SCOPE OF WORK",
+    "section": "Section",
+    "specification": "Specification and scope of work"
+  },
+  "systems": {
+    "title": "SPECIFICATION OF PERFORMED WORK",
+    "workDescription": "Work was carried out on {date} by a certified Firefly service engineer: {name}.",
+    "systemNumber": "System {name} no: {number}",
+    "photoLabel": "Photo no: {number}",
+    "addressLabel": "System address:",
+    "reportDate": "Date of preparation of the Firefly system review protocol: {date}.",
+    "contact": "Contact to Firefly Poland service department:",
+    "contactMobile": "Mobile PL: +48 660 626 222",
+    "contactEmail": "E-mail: Service.Poland@firefly.se",
+    "contactCompany": "Firefly Polska",
+    "contactAddress": "ul. Solskiego 12",
+    "contactCity": "52-416 Wrocław",
+    "contactWeb": "web: ",
+    "tableHeaders": {
+      "component": "System component",
+      "score": "Score",
+      "nextReview": "Comment"
+    },
+    "nextReviewDate": "Next review date: {date}",
+    "lastReviewDate": "Last review date: {date}",
+    "reportEmailLabel": "Report email:",
+    "contactPersonLabel": "Contact person:",
+    "acceptance": {
+      "conditional": "I conditionally approve the system for use.",
+      "rejected": "I do not approve the system for use.",
+      "accepted": "I approve the system for use.",
+      "unknown": "System status unknown."
+    }
+  },
+  "legend": {
+    "green": "System approved.",
+    "yellow": "Errors in system or functionality. Necessary changes according to Firefly documentation.",
+    "red": "System inoperative. Immediate repair actions required.",
+    "blue": "A return visit by a Firefly service technician is required."
+  },
+  "signatures": {
+    "serviceEngineer": "service engineer"
+  },
+  "defaultProcedures": {
+    "centralSystem": {
+      "name": "Central unit",
+      "description": "1. Check inputs, outputs, electrical connections, batteries and internal voltages. \n2. Check configuration and software.\n3. Functional testing.\n4. Check production process stop."
+    },
+    "pumpSystem": {
+      "name": "Pump system",
+      "description": "1. Check for leaks.\n2. Check pressure gauge operation.\n3. Check safety button operation.\n4. Check pump operation by starting it.\n5. Check alarm signal transmission to control panel.\n6. Check pump grounding and protection.\n7. Check pressure tank parameters and functionality.\n8. Check buffer tank functionality and alarms.\n9. Control/test safety valve."
+    },
+    "detectionZones": {
+      "name": "Detection zones",
+      "description": "1. Check detection function and detector sensitivity by triggering detection.\n2. Check detector temperatures and humidity readings.\n3. Clean detector lenses.\n4. Check condition of lenses and detector mounting rings.\n5. Check detector shield wear.\n6. Check detector cooling and purging systems."
+    },
+    "extinguishingZones": {
+      "name": "Extinguishing zones",
+      "description": "1. Check extinguishing zone functionality by activating extinguishing.\n2. Check and clean water filters.\n3. Check functionality and activate isolating valve.\n4. Test electrical connection of CO2 cylinder activator.\n5. Check CO2 cylinder parameters and calibration.\n6. Check flexible hose permeability and directional valve."
+    },
+    "heatingSystem": {
+      "name": "Heating system",
+      "description": "1. Check for errors.\n2. Check thermostat settings and functionality.\n3. Check alarm signal transmission to control panel.\n4. Check grounding and protection.\n5. Check heating cable functionality.\n6. Measure resistance and current of heating cables.\n7. Visual check of thermal insulation condition and losses."
+    },
+    "processStop": {
+      "name": "Process stop, technical error",
+      "description": "1. Activate process stop relay. \n2. Activate technical error relay."
+    }
+  }
+}
+

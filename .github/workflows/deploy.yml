@@ -1,0 +1,70 @@
+# GitHub Actions workflow for deploying PDF Cloud Function
+# Modified: 2025-11-20 - Initial Cloud Function deployment workflow
+# Uses Firebase CLI to deploy Cloud Functions triggered by Firestore document creation
+
+name: Deploy Cloud Function
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+env:
+  PROJECT_ID: ${{ secrets.GCP_PROJECT_ID }}
+  STORAGE_BUCKET: ${{ secrets.STORAGE_BUCKET_NAME }}
+
+jobs:
+  deploy:
+    name: Deploy Firebase Function
+    runs-on: ubuntu-latest
+    
+    permissions:
+      contents: read
+      id-token: write
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Authenticate to Google Cloud
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: 'projects/895730078029/locations/global/workloadIdentityPools/github-pool/providers/github-provider'
+          service_account: 'pdf-service-account@aicomm-insp.iam.gserviceaccount.com'
+
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@v2
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          cache: 'npm'
+          cache-dependency-path: package.json
+
+      - name: Install Firebase CLI
+        run: npm install -g firebase-tools
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Deploy Firebase Function
+        run: |-
+          echo "Deploying Cloud Function to project: $PROJECT_ID"
+          echo "Storage bucket: $STORAGE_BUCKET"
+          
+          firebase deploy --only functions \
+            --project $PROJECT_ID \
+            --token "${{ secrets.FIREBASE_TOKEN }}"
+        
+        env:
+          STORAGE_BUCKET_NAME: ${{ secrets.STORAGE_BUCKET_NAME }}
+
+      - name: Show deployment info
+        run: |-
+          echo "Function deployed successfully!"
+          echo "Project: $PROJECT_ID"
+          echo "Function: generatePdfOnDocumentCreate"
+          echo "Trigger: Firestore document creation in orders/{orderId}/ordersPdfData/{pdfDataId}"
+

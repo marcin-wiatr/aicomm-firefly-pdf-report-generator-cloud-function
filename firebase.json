@@ -1,0 +1,19 @@
+{
+  "functions": [
+    {
+      "source": ".",
+      "codebase": "default",
+      "runtime": "nodejs18",
+      "ignore": [
+        "node_modules/**",
+        ".git/**",
+        "*.md",
+        ".local-test/**",
+        "output/**",
+        ".github/**",
+        ".cursor/**"
+      ]
+    }
+  ]
+}
+

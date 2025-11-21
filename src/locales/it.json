@@ -1,0 +1,89 @@
+{
+  "_comment": "Modified: 2025-11-14 12:30:00 - Added addressLabel translation key for system address display in table",
+  "cover": {
+    "defaultTitle": "RAPPORTO DI REVISIONE DEL SISTEMA FIREFLY",
+    "title": {
+      "service": "RAPPORTO DI REVISIONE DEL SISTEMA FIREFLY",
+      "acceptance": "RAPPORTO DI ACCETTAZIONE DEL SISTEMA FIREFLY",
+      "repair": "RAPPORTO DI RIPARAZIONE DEL SISTEMA FIREFLY",
+      "warranty": "RAPPORTO DI RIPARAZIONE IN GARANZIA DEL SISTEMA FIREFLY"
+    },
+    "clientName": "Nome cliente: ",
+    "reportNumber": "Numero rapporto: ",
+    "workDate": "Data lavori eseguiti: ",
+    "clientAddress": "Indirizzo cliente: ",
+    "contactPerson": "Persona di contatto: ",
+    "contactEmail": "Email contatto: "
+  },
+  "procedures": {
+    "title": "DESCRIZIONE E AMBITO DEI LAVORI",
+    "section": "Sezione",
+    "specification": "Specifica e ambito dei lavori"
+  },
+  "systems": {
+    "title": "SPECIFICA DEI LAVORI ESEGUITI",
+    "workDescription": "I lavori sono stati eseguiti il {date} da un ingegnere di servizio Firefly certificato: {name}.",
+    "systemNumber": "Sistema {name} n: {number}",
+    "photoLabel": "Foto n: {number}",
+    "addressLabel": "Indirizzo del sistema:",
+    "reportDate": "Data di preparazione del protocollo di revisione del sistema Firefly: {date}.",
+    "contact": "Contatto al dipartimento di servizio Firefly Poland:",
+    "contactMobile": "Mobile PL: +48 660 626 222",
+    "contactEmail": "E-mail: Service.Poland@firefly.se",
+    "contactCompany": "Firefly Polska",
+    "contactAddress": "ul. Solskiego 12",
+    "contactCity": "52-416 Wrocław",
+    "contactWeb": "web: ",
+    "tableHeaders": {
+      "component": "Componente del sistema",
+      "score": "Valutazione",
+      "nextReview": "Commento"
+    },
+    "nextReviewDate": "Data prossima revisione: {date}",
+    "lastReviewDate": "Data ultima revisione: {date}",
+    "reportEmailLabel": "E-mail rapporto:",
+    "contactPersonLabel": "Persona di contatto:",
+    "acceptance": {
+      "conditional": "Approvazione condizionale del sistema per l'uso.",
+      "rejected": "Non approvo il sistema per l'uso.",
+      "accepted": "Approvazione del sistema per l'uso.",
+      "unknown": "Stato del sistema sconosciuto."
+    }
+  },
+  "legend": {
+    "green": "Sistema approvato.",
+    "yellow": "Errori nel sistema o nella funzionalità. Modifiche necessarie secondo la documentazione Firefly.",
+    "red": "Sistema non funzionante. Azioni di riparazione immediate necessarie.",
+    "blue": "È necessaria una visita di ritorno di un tecnico di servizio Firefly."
+  },
+  "signatures": {
+    "serviceEngineer": "ingegnere di servizio"
+  },
+  "defaultProcedures": {
+    "centralSystem": {
+      "name": "Unità centrale",
+      "description": "1. Controllo ingressi, uscite, connessioni elettriche, batterie e tensioni interne. \n2. Controllo configurazione e software.\n3. Test funzionale.\n4. Controllo arresto processo di produzione."
+    },
+    "pumpSystem": {
+      "name": "Sistema pompa",
+      "description": "1. Controllo perdite.\n2. Controllo corretto funzionamento dei manometri.\n3. Controllo funzionamento pulsante di sicurezza.\n4. Controllo funzionamento pompa mediante avviamento.\n5. Controllo trasmissione segnali di allarme al pannello di controllo.\n6. Controllo messa a terra pompa e protezioni.\n7. Controllo parametri e funzionalità serbatoio pressurizzato.\n8. Controllo funzionalità e allarmi serbatoio tampone.\n9. Controllo/test valvola di sicurezza."
+    },
+    "detectionZones": {
+      "name": "Zone di rilevamento",
+      "description": "1. Controllo funzione di rilevamento e sensibilità dei rilevatori mediante attivazione del rilevamento.\n2. Controllo temperature e letture di umidità dei rilevatori.\n3. Pulizia lenti dei rilevatori.\n4. Controllo stato delle lenti e anelli di montaggio dei rilevatori.\n5. Controllo usura degli schermi dei rilevatori.\n6. Controllo sistemi di raffreddamento e spurgo dei rilevatori."
+    },
+    "extinguishingZones": {
+      "name": "Zone di estinzione",
+      "description": "1. Controllo funzionalità zone di estinzione mediante attivazione dell'estinzione.\n2. Controllo e pulizia filtri acqua.\n3. Controllo funzionalità e attivazione valvola isolante.\n4. Test connessione elettrica attivatore bombole CO2.\n5. Controllo parametri bombole CO2 e loro calibrazione.\n6. Controllo permeabilità tubi flessibili e valvola direzionale."
+    },
+    "heatingSystem": {
+      "name": "Sistema di riscaldamento",
+      "description": "1. Controllo errori.\n2. Controllo impostazioni e funzionalità termostati.\n3. Controllo trasmissione segnali di allarme al pannello di controllo.\n4. Controllo messa a terra e protezioni.\n5. Controllo funzionalità cavi riscaldanti.\n6. Misura resistenza e corrente cavi riscaldanti.\n7. Controllo visivo stato isolamento termico e sue perdite."
+    },
+    "processStop": {
+      "name": "Arresto processo, errore tecnico",
+      "description": "1. Attivazione relè arresto processo. \n2. Attivazione relè errore tecnico."
+    }
+  }
+}
+
